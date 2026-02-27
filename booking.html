@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+<meta charset="UTF-8">
+<title>Đặt phòng</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<div class="logo">🏨 HotelPro</div>
+
+<ul>
+<li><a href="index.html">Dashboard</a></li>
+<li><a href="rooms.html">Quản lý phòng</a></li>
+<li class="active"><a href="booking.html">Đặt phòng</a></li>
+<li><a href="checkin.html">Check-in / Check-out</a></li>
+<li><a href="invoice.html">Hóa đơn</a></li>
+<li><a href="customers.html">Khách hàng</a></li>
+<li><a href="account.html">Tài khoản</a></li>
+</ul>
+
+</div>
+
+<div class="content">
+
+<div class="topbar">
+<h1>Đặt phòng</h1>
+<div>👤 Admin</div>
+</div>
+
+<div class="section">
+
+<h2>Tạo Booking</h2>
+
+<input type="date" id="checkinDate">
+
+<input type="date" id="checkoutDate">
+
+<input type="text" id="bookingName" placeholder="Tên khách">
+
+<input type="text" id="bookingRoom" placeholder="Mã phòng">
+
+<button type="button" onclick="addBooking()">
+Xác nhận Booking
+</button>
+
+</div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>

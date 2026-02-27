@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Khách hàng</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="sidebar">
+
+        <div class="logo">🏨 HotelPro</div>
+
+        <ul>
+
+            <li>
+                <a href="index.html">Dashboard</a>
+            </li>
+
+            <li>
+                <a href="rooms.html">Quản lý phòng</a>
+            </li>
+
+            <li>
+                <a href="booking.html">Đặt phòng</a>
+            </li>
+
+            <li>
+                <a href="checkin.html">Check-in / Check-out</a>
+            </li>
+
+            <li>
+                <a href="invoice.html">Hóa đơn</a>
+            </li>
+
+            <li class="active">
+                <a href="customers.html">Khách hàng</a>
+            </li>
+
+            <li>
+                <a href="account.html">Tài khoản</a>
+            </li>
+
+        </ul>
+
+    </div>
+
+
+    <div class="content">
+
+        <div class="topbar">
+
+            <h1>Khách hàng</h1>
+
+            <div>
+                👤 Admin
+            </div>
+
+        </div>
+
+
+        <div class="section">
+
+            <h2>
+                Thêm khách hàng
+            </h2>
+
+            <input type="text" id="cusName" placeholder="Tên khách">
+
+            <input type="text" id="cusPhone" placeholder="Số điện thoại">
+
+            <input type="email" id="cusEmail" placeholder="Email">
+
+            <button type="button" onclick="addCustomer()">
+                Thêm
+            </button>
+
+
+            <h2 style="margin-top:30px;">
+                Danh sách khách
+            </h2>
+
+            <table>
+
+                <tr>
+                    <th>Tên</th>
+                    <th>SĐT</th>
+                    <th>Email</th>
+                    <th>Xóa</th>
+                </tr>
+
+                <tbody id="customerTable">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>

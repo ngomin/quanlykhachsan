@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Quản lý phòng</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <div class="logo">🏨 HotelPro</div>
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li class="active"><a href="rooms.html">Quản lý phòng</a></li>
+            <li><a href="booking.html">Đặt phòng</a></li>
+            <li><a href="checkin.html">Check-in / Check-out</a></li>
+            <li><a href="invoice.html">Hóa đơn</a></li>
+            <li><a href="customers.html">Khách hàng</a></li>
+            <li><a href="account.html">Tài khoản</a></li>
+        </ul>
+    </div>
+
+    <div class="content">
+
+        <div class="topbar">
+            <h1>Quản lý phòng</h1>
+        </div>
+
+        <div class="section">
+
+            <h2>Thêm phòng</h2>
+
+            <input type="text" id="roomCode" placeholder="Mã phòng">
+
+            <select id="roomType" onchange="autoSetRoomPrice()">
+                <option value="">-- Chọn loại phòng --</option>
+                <option value="Standard">Standard</option>
+                <option value="Deluxe">Deluxe</option>
+                <option value="VIP">VIP</option>
+            </select>
+
+            <select id="roomStatus">
+                <option>Trống</option>
+                <option>Đang ở</option>
+                <option>Bảo trì</option>
+            </select>
+
+            <input type="number" id="roomPrice" placeholder="Giá/đêm" readonly>
+
+            <button onclick="addRoom()">Thêm phòng</button>
+
+            <h2 style="margin-top:30px;">Danh sách phòng</h2>
+
+            <table>
+                <tr>
+                    <th>Mã phòng</th>
+                    <th>Loại</th>
+                    <th>Trạng thái</th>
+                    <th>Giá/đêm</th>
+                    <th>Xóa</th>
+                </tr>
+
+                <tbody id="roomTable"></tbody>
+
+            </table>
+
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>

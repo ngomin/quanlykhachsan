@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Check-in / Check-out</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="sidebar">
+
+        <div class="logo">🏨 HotelPro</div>
+
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="rooms.html">Quản lý phòng</a></li>
+            <li><a href="booking.html">Đặt phòng</a></li>
+            <li class="active"><a href="checkin.html">Check-in / Check-out</a></li>
+            <li><a href="invoice.html">Hóa đơn</a></li>
+            <li><a href="customers.html">Khách hàng</a></li>
+            <li><a href="account.html">Tài khoản</a></li>
+        </ul>
+
+    </div>
+
+    <div class="content">
+
+        <div class="topbar">
+            <h1>Check-in / Check-out</h1>
+            <div>👤 Admin</div>
+        </div>
+
+        <div class="section">
+
+            <h2>Danh sách Booking</h2>
+
+            <table>
+
+                <tr>
+                    <th>Tên khách</th>
+                    <th>Phòng</th>
+                    <th>Ngày nhận</th>
+                    <th>Trạng thái</th>
+                    <th>Hành động</th>
+                </tr>
+
+                <tbody id="checkinTable"></tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>

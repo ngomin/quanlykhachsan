@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Hóa đơn</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="sidebar">
+
+        <div class="logo">🏨 HotelPro</div>
+
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="rooms.html">Quản lý phòng</a></li>
+            <li><a href="booking.html">Đặt phòng</a></li>
+            <li><a href="checkin.html">Check-in / Check-out</a></li>
+            <li class="active"><a href="invoice.html">Hóa đơn</a></li>
+            <li><a href="customers.html">Khách hàng</a></li>
+            <li><a href="account.html">Tài khoản</a></li>
+        </ul>
+
+    </div>
+
+    <div class="content">
+
+        <div class="topbar">
+            <h1>Hóa đơn</h1>
+            <div>👤 Admin</div>
+        </div>
+
+        <div class="section">
+
+            <h2>Tính tiền</h2>
+
+            <!-- Số đêm -->
+            <input type="number" id="nights" placeholder="Số đêm" min="1">
+
+            <!-- Chọn phòng -->
+            <select id="invoiceRoom" onchange="updateRoomPrice()">
+                <option value="">-- Chọn phòng --</option>
+            </select>
+
+            <!-- Giá phòng -->
+            <input type="number" id="price" placeholder="Giá phòng / đêm" readonly>
+
+            <!-- Phí dịch vụ -->
+            <input type="number" id="service" placeholder="Phí dịch vụ">
+
+            <!-- Giảm giá -->
+            <input type="number" id="discount" placeholder="Giảm giá">
+
+            <!-- Nút tính tiền -->
+            <button type="button" onclick="calculateInvoice()">
+                Tính tiền
+            </button>
+
+            <h2 style="margin-top:30px;">Chi tiết hóa đơn</h2>
+
+            <table>
+                <tr>
+                    <th>Tổng tiền phòng</th>
+                    <th>Phí dịch vụ</th>
+                    <th>Thuế (10%)</th>
+                    <th>Giảm giá</th>
+                    <th>Thành tiền</th>
+                </tr>
+                <tbody id="invoiceResult"></tbody>
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
